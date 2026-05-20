@@ -1,0 +1,21 @@
+nohup: ignoring input
+Forwarding from 0.0.0.0:30006 -> 80
+Handling connection for 30006
+Handling connection for 30006
+Handling connection for 30006
+Handling connection for 30006
+E0504 19:53:34.899789  137998 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 30006 -> 80: error forwarding port 80 to pod 27097fc98ffd25928bec5ec25af6b2c0f02eb77ca8b67668bdbadf99da859ddd, uid : container not running (27097fc98ffd25928bec5ec25af6b2c0f02eb77ca8b67668bdbadf99da859ddd)"
+Handling connection for 30006
+E0504 19:54:09.931899  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+Handling connection for 30006
+E0504 19:54:39.983433  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+Handling connection for 30006
+Handling connection for 30006
+E0504 20:06:23.093177  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+E0504 20:06:23.093159  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+Handling connection for 30006
+E0504 20:10:10.701404  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+Handling connection for 30006
+Handling connection for 30006
+E0504 20:15:27.147879  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
+E0504 20:15:27.147879  137998 portforward.go:455] "Unhandled Error" err="error creating error stream for port 30006 -> 80: Timeout occurred"
